@@ -21,6 +21,8 @@ For me, building an AI application isn't just about getting a model to generate 
 - **Data & Retrieval:** Pandas, NumPy, FAISS, ChromaDB, Vector Databases
 - **Tools & Infrastructure:** Docker, Git, GitHub, Redis, Supabase
 
+---
+
 ### Things I've Been Building
 
 **1. [REFERA – Your AI Research Companion](https://github.com/sujithvaishnav/REFERA)** 
